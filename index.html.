@@ -1,0 +1,137 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A Little Something ♡</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- WELCOME PAGE -->
+  <section class="page welcome active" id="welcome">
+    <div class="sparkle">✧</div>
+    <p class="small-text">A LITTLE SOMETHING FOR YOU</p>
+
+    <h1>My lovee❤️</h1>
+
+    <p class="message">
+      I made something for you.<br>
+      I hope you'll take a little time to see it.
+    </p>
+
+    <button onclick="begin()">Open this ♡</button>
+    <p class="footer">made with sincerity ♡</p>
+  </section>
+
+
+  <!-- APOLOGY PAGE -->
+  <section class="page letter-page" id="letterPage">
+    <p class="small-text">A FEW WORDS FROM ME</p>
+    <h1>A letter for you</h1>
+    <p class="message">There's something I'd like you to read.</p>
+
+    <div class="envelope-area" onclick="openLetter()">
+      <div class="envelope" id="envelope">
+        <div class="envelope-back"></div>
+        <div class="letter-paper">A little note for you ♡</div>
+        <div class="envelope-front"></div>
+        <div class="envelope-flap"></div>
+        <div class="envelope-heart">♡</div>
+      </div>
+    </div>
+
+    <button id="openLetterButton" onclick="openLetter()">Open your letter ♡</button>
+
+    <article class="letter-content" id="letterContent">
+      <h2>Hey,</h2>
+
+      <p>
+        First, I'm genuinely sorry for jumping to conclusions without knowing
+        the full story. I should have asked instead of assuming, and I
+        acknowledge that I was wrong.
+      </p>
+
+      <p>
+        I know you've said you're fine and that you've forgiven me, and I
+        truly appreciate that. But I can't help feeling like something is a
+        little different. Maybe I'm overthinking, but I just hope my actions
+        haven't changed the way you see me.
+      </p>
+
+      <p>
+        I genuinely didn't mean to offend or hurt you, and I regret handling
+        things the way I did.
+      </p>
+
+      <p>
+        I don't expect you to act like nothing happened. I just wanted to
+        sincerely apologise and let you know that I mean it.
+      </p>
+
+      <p>Once again, I'm sorry. ♡</p>
+    </article>
+
+    <div class="button-row">
+      <button class="secondary" onclick="showPage('welcome')">Back to welcome</button>
+      <button id="continueButton" onclick="showPage('skyPage')" hidden>Continue ♡</button>
+    </div>
+  </section>
+
+
+  <!-- SKY PAGE -->
+  <section class="page sky-page" id="skyPage">
+    <p class="small-text">SOME LITTLE THINGS</p>
+    <h1>A Sky Full of Reasons</h1>
+    <p class="message">Tap the glowing stars. Each one holds something I appreciate about you.</p>
+
+    <div class="sky" id="sky">
+      <div class="cloud cloud-one"></div>
+      <div class="cloud cloud-two"></div>
+      <div class="cloud cloud-three"></div>
+      <div id="stars"></div>
+
+      <div class="reason-box" id="reasonBox">
+        <p class="small-text" id="reasonNumber"></p>
+        <h2 id="reasonTitle"></h2>
+        <p id="reasonText"></p>
+        <button class="secondary" onclick="closeReason()">Close ♡</button>
+      </div>
+    </div>
+
+    <p class="message sky-caption">Some things deserve their own little place in the sky.</p>
+
+    <div class="button-row">
+      <button class="secondary" onclick="showPage('letterPage')">Back to letter</button>
+      <button onclick="showPage('finalPage')">One last thing ♡</button>
+    </div>
+  </section>
+
+
+  <!-- FINAL PAGE -->
+  <section class="page final-page" id="finalPage">
+    <div class="final-card">
+      <p class="small-text">BEFORE YOU GO</p>
+      <h1>One last thing ♡</h1>
+
+      <p>
+        I hope you know that I genuinely appreciate you. Not just for the
+        big things, but for all those little things you do without even
+        realising how much they mean.
+      </p>
+
+      <p>I made this because I wanted you to know that.</p>
+
+      <h2>That's all. I love you. ❤️</h2>
+
+      <button class="secondary" onclick="showPage('skyPage')">Back to stars</button>
+    </div>
+  </section>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
